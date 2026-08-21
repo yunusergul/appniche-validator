@@ -1,0 +1,612 @@
+{
+  "Senior Reminder App": {
+    "popularity": 73,
+    "difficulty": 40,
+    "monthly_searches": "75K - 250K",
+    "market_mrr_pool": "$6.7K / ay",
+    "avg_mrr": "$1.3K / ay",
+    "total_downloads_pool": "~25.8K / ay",
+    "top_competitor": {
+      "name": "Senior Reminder App (c050bb)",
+      "developer": "Olajesu Olorunfemi",
+      "rating": "3.0⭐ (2 reviews)",
+      "price": "Free",
+      "mrr": "$2 / ay",
+      "downloads": "~17 / ay",
+      "days_since_update": 271,
+      "model": "One-Time IAP"
+    },
+    "competitors": [
+      {
+        "rank": 1,
+        "name": "Senior Reminder App (c050bb)",
+        "rating": "3.0⭐ (2)",
+        "mrr": "$2 / ay",
+        "downloads": "~17 / ay",
+        "updated_days_ago": 271,
+        "model": "One-Time IAP"
+      },
+      {
+        "rank": 2,
+        "name": "Reminder & Countdown",
+        "rating": "4.76⭐ (16,357)",
+        "mrr": "$881 / ay",
+        "downloads": "~6.8K / ay",
+        "updated_days_ago": 219,
+        "model": "One-Time IAP"
+      },
+      {
+        "rank": 3,
+        "name": "Reminder, Reminders with Voice",
+        "rating": "4.68⭐ (20,412)",
+        "mrr": "$4.1K / ay",
+        "downloads": "~11.4K / ay",
+        "updated_days_ago": 12,
+        "model": "Subscription MRR"
+      },
+      {
+        "rank": 4,
+        "name": "hip: Birthday Reminder App",
+        "rating": "4.68⭐ (17,726)",
+        "mrr": "$1.5K / ay",
+        "downloads": "~6.2K / ay",
+        "updated_days_ago": 36,
+        "model": "Subscription MRR"
+      },
+      {
+        "rank": 5,
+        "name": "Remind Me: ToDo reminder",
+        "rating": "4.47⭐ (2,423)",
+        "mrr": "$177 / ay",
+        "downloads": "~1.4K / ay",
+        "updated_days_ago": 817,
+        "model": "One-Time IAP"
+      }
+    ],
+    "reviews_mining": {
+      "complaints": [
+        "Senior Reminder App (c050bb) için arayüz karmaşıklığı ve abonelik fiyatlandırması şikayetleri"
+      ],
+      "feature_requests": [
+        "Senior Reminder App (c050bb) için eksik: Kilit ekranı ve interaktif iOS Widget desteği.",
+        "Senior Reminder App (c050bb) için eksik: Verileri CSV/PDF veya dışa aktarma (Export) imkanı."
+      ]
+    }
+  },
+  "Medication Reminder for Elderly": {
+    "popularity": 71,
+    "difficulty": 24,
+    "monthly_searches": "75K - 250K",
+    "market_mrr_pool": "$9.1K / ay",
+    "avg_mrr": "$1.8K / ay",
+    "total_downloads_pool": "~59.5K / ay",
+    "top_competitor": {
+      "name": "Hero: Medication Manager",
+      "developer": "Hero Health, Inc.",
+      "rating": "4.7⭐ (10,389 reviews)",
+      "price": "Free",
+      "mrr": "$2.5K / ay",
+      "downloads": "~8.2K / ay",
+      "days_since_update": 2,
+      "model": "Subscription MRR"
+    },
+    "competitors": [
+      {
+        "rank": 1,
+        "name": "Hero: Medication Manager",
+        "rating": "4.7⭐ (10,389)",
+        "mrr": "$2.5K / ay",
+        "downloads": "~8.2K / ay",
+        "updated_days_ago": 2,
+        "model": "Subscription MRR"
+      },
+      {
+        "rank": 2,
+        "name": "Pill Reminder - A Meds Tracker",
+        "rating": "4.29⭐ (2,420)",
+        "mrr": "$196 / ay",
+        "downloads": "~1.8K / ay",
+        "updated_days_ago": 2967,
+        "model": "One-Time IAP"
+      },
+      {
+        "rank": 3,
+        "name": "Max - Pill reminder",
+        "rating": "4.77⭐ (9,593)",
+        "mrr": "$1.1K / ay",
+        "downloads": "~8.7K / ay",
+        "updated_days_ago": 37,
+        "model": "One-Time IAP"
+      },
+      {
+        "rank": 4,
+        "name": "Medisafe Medication Management",
+        "rating": "4.71⭐ (101,082)",
+        "mrr": "$5.3K / ay",
+        "downloads": "~40.7K / ay",
+        "updated_days_ago": 58,
+        "model": "One-Time IAP"
+      },
+      {
+        "rank": 5,
+        "name": "Dosecast: My Pill Reminder App",
+        "rating": "4.1⭐ (272)",
+        "mrr": "$31 / ay",
+        "downloads": "~87 / ay",
+        "updated_days_ago": 1243,
+        "model": "Subscription MRR"
+      }
+    ],
+    "reviews_mining": {
+      "complaints": [
+        "Kullanıcı Deneyimi: \"She would forget what day it was and could not remember if she had taken her medicine or not\"",
+        "Kullanıcı Deneyimi: \"We had the weekly daily trays, calendars and other reminders but it was not working\"",
+        "Kullanıcı Deneyimi: \"It took a tremendous load off my plate\"",
+        "Fiyat & Abonelik: \"The device looks great, the app is easy to use, and the peace of mind is worth far more than the reasonable monthly subs\"",
+        "Kullanıcı Deneyimi: \"Eventually, we had to have her open up the thing (which as not easy for her) and take out all the little trays, then tak\""
+      ],
+      "feature_requests": [
+        "Talep Edilen: \"Our adult son has autism and epilepsy, and his twice-daily seizure medications are critical — missing a dose will cause \""
+      ]
+    }
+  },
+  "Pill Reminder Caregiver": {
+    "popularity": 74,
+    "difficulty": 40,
+    "monthly_searches": "75K - 250K",
+    "market_mrr_pool": "$7.4K / ay",
+    "avg_mrr": "$1.5K / ay",
+    "total_downloads_pool": "~56.2K / ay",
+    "top_competitor": {
+      "name": "Medisafe Medication Management",
+      "developer": "MediSafe Inc.",
+      "rating": "4.71⭐ (101,082 reviews)",
+      "price": "Free",
+      "mrr": "$6.1K / ay",
+      "downloads": "~47.3K / ay",
+      "days_since_update": 58,
+      "model": "One-Time IAP"
+    },
+    "competitors": [
+      {
+        "rank": 1,
+        "name": "Medisafe Medication Management",
+        "rating": "4.71⭐ (101,082)",
+        "mrr": "$6.1K / ay",
+        "downloads": "~47.3K / ay",
+        "updated_days_ago": 58,
+        "model": "One-Time IAP"
+      },
+      {
+        "rank": 2,
+        "name": "Pillio Pill Reminder & Tracker",
+        "rating": "4.47⭐ (74)",
+        "mrr": "$131 / ay",
+        "downloads": "~362 / ay",
+        "updated_days_ago": 9,
+        "model": "Subscription MRR"
+      },
+      {
+        "rank": 3,
+        "name": "Buzz: Pill Reminder & Tracker",
+        "rating": "5.0⭐ (16)",
+        "mrr": "$22 / ay",
+        "downloads": "~208 / ay",
+        "updated_days_ago": 103,
+        "model": "One-Time IAP"
+      },
+      {
+        "rank": 4,
+        "name": "Max - Pill reminder",
+        "rating": "4.77⭐ (9,593)",
+        "mrr": "$1.1K / ay",
+        "downloads": "~8.2K / ay",
+        "updated_days_ago": 37,
+        "model": "One-Time IAP"
+      },
+      {
+        "rank": 5,
+        "name": "Dosecast: My Pill Reminder App",
+        "rating": "4.1⭐ (272)",
+        "mrr": "$31 / ay",
+        "downloads": "~87 / ay",
+        "updated_days_ago": 1243,
+        "model": "Subscription MRR"
+      }
+    ],
+    "reviews_mining": {
+      "complaints": [
+        "Kullanıcı Deneyimi: \"I literally have to take medicine every two hours, so getting an alert instead of having to watch the clock is such a ga\"",
+        "Kullanıcı Deneyimi: \"It’s one of the simplest apps on my phone, but one that has had the greatest impact on my life\"",
+        "Kullanıcı Deneyimi: \"I have had a number of medical issues beginning in the middle of COVID lockdown\"",
+        "Kullanıcı Deneyimi: \"My life has changed drastically and I have had to adjust my life to accommodate my new needs\"",
+        "Kullanıcı Deneyimi: \"When I began I had no guidance in choosing a medication reminder application\""
+      ],
+      "feature_requests": [
+        "Talep Edilen: \"My life has changed drastically and I have had to adjust my life to accommodate my new needs\"",
+        "Geliştirme Önerisi: \"Recently I found I have been having an issue with tracking a medication so I sent a request for help message\"",
+        "Talep Edilen: \"If it wasn’t for this app I don’t know if I would have found this interaction on my own but my doctors and pharmacist mo\""
+      ]
+    }
+  },
+  "Elderly Care Tracker": {
+    "popularity": 73,
+    "difficulty": 40,
+    "monthly_searches": "75K - 250K",
+    "market_mrr_pool": "$2.0K / ay",
+    "avg_mrr": "$399 / ay",
+    "total_downloads_pool": "~15.6K / ay",
+    "top_competitor": {
+      "name": "Nanaroo Care Tracker",
+      "developer": "Nanaroo LLC",
+      "rating": "4.95⭐ (20 reviews)",
+      "price": "Free",
+      "mrr": "$8 / ay",
+      "downloads": "~72 / ay",
+      "days_since_update": 372,
+      "model": "One-Time IAP"
+    },
+    "competitors": [
+      {
+        "rank": 1,
+        "name": "Nanaroo Care Tracker",
+        "rating": "4.95⭐ (20)",
+        "mrr": "$8 / ay",
+        "downloads": "~72 / ay",
+        "updated_days_ago": 372,
+        "model": "One-Time IAP"
+      },
+      {
+        "rank": 2,
+        "name": "Caring Village: Caregiver App",
+        "rating": "4.46⭐ (35)",
+        "mrr": "$3 / ay",
+        "downloads": "~21 / ay",
+        "updated_days_ago": 49,
+        "model": "One-Time IAP"
+      },
+      {
+        "rank": 3,
+        "name": "CareLinx: In-Home Care",
+        "rating": "4.48⭐ (2,035)",
+        "mrr": "$123 / ay",
+        "downloads": "~1.1K / ay",
+        "updated_days_ago": 29,
+        "model": "One-Time IAP"
+      },
+      {
+        "rank": 4,
+        "name": "Tenara: Elder Care Tracker",
+        "rating": "0.0⭐ (0)",
+        "mrr": "$0 / ay",
+        "downloads": "~0 / ay",
+        "updated_days_ago": 133,
+        "model": "Subscription MRR"
+      },
+      {
+        "rank": 5,
+        "name": "AxisCare Mobile",
+        "rating": "4.8⭐ (28,110)",
+        "mrr": "$1.9K / ay",
+        "downloads": "~14.3K / ay",
+        "updated_days_ago": 13,
+        "model": "One-Time IAP"
+      }
+    ],
+    "reviews_mining": {
+      "complaints": [
+        "Nanaroo Care Tracker için arayüz karmaşıklığı ve abonelik fiyatlandırması şikayetleri"
+      ],
+      "feature_requests": [
+        "Nanaroo Care Tracker için eksik: Kilit ekranı ve interaktif iOS Widget desteği.",
+        "Nanaroo Care Tracker için eksik: Verileri CSV/PDF veya dışa aktarma (Export) imkanı.",
+        "Nanaroo Care Tracker için eksik: Tamamen çevrimdışı (Offline) çalışma ve gizlilik."
+      ]
+    }
+  },
+  "Caregiver App": {
+    "popularity": 70,
+    "difficulty": 52,
+    "monthly_searches": "75K - 250K",
+    "market_mrr_pool": "$40.8K / ay",
+    "avg_mrr": "$8.2K / ay",
+    "total_downloads_pool": "~165.7K / ay",
+    "top_competitor": {
+      "name": "Care.com Caregiver: Find Jobs",
+      "developer": "Care.com, Inc.",
+      "rating": "4.61⭐ (152,861 reviews)",
+      "price": "Free",
+      "mrr": "$35.8K / ay",
+      "downloads": "~120.1K / ay",
+      "days_since_update": 0,
+      "model": "Subscription MRR"
+    },
+    "competitors": [
+      {
+        "rank": 1,
+        "name": "Care.com Caregiver: Find Jobs",
+        "rating": "4.61⭐ (152,861)",
+        "mrr": "$35.8K / ay",
+        "downloads": "~120.1K / ay",
+        "updated_days_ago": 0,
+        "model": "Subscription MRR"
+      },
+      {
+        "rank": 2,
+        "name": "Caregiver by GT Independence",
+        "rating": "2.71⭐ (606)",
+        "mrr": "$56 / ay",
+        "downloads": "~435 / ay",
+        "updated_days_ago": 40,
+        "model": "One-Time IAP"
+      },
+      {
+        "rank": 3,
+        "name": "WellSky Personal Care",
+        "rating": "3.91⭐ (8,487)",
+        "mrr": "$747 / ay",
+        "downloads": "~5.8K / ay",
+        "updated_days_ago": 29,
+        "model": "One-Time IAP"
+      },
+      {
+        "rank": 4,
+        "name": "Care.com: Hire Caregivers",
+        "rating": "4.37⭐ (40,378)",
+        "mrr": "$1.4K / ay",
+        "downloads": "~13.3K / ay",
+        "updated_days_ago": 0,
+        "model": "One-Time IAP"
+      },
+      {
+        "rank": 5,
+        "name": "Find Child Care: Sittercity",
+        "rating": "4.73⭐ (59,786)",
+        "mrr": "$2.8K / ay",
+        "downloads": "~26.1K / ay",
+        "updated_days_ago": 22,
+        "model": "One-Time IAP"
+      }
+    ],
+    "reviews_mining": {
+      "complaints": [
+        "Care.com Caregiver: Find Jobs: Abonelik modeli ve otomatik yenileme ücretleri kullanıcılar tarafından yüksek bulunabilir.",
+        "Care.com Caregiver: Find Jobs: Başlangıçta zorunlu hesap oluşturma ve onboarding adımları sürtünme yaratıyor."
+      ],
+      "feature_requests": [
+        "Care.com Caregiver: Find Jobs için eksik: Kilit ekranı ve interaktif iOS Widget desteği.",
+        "Care.com Caregiver: Find Jobs için eksik: Verileri CSV/PDF veya dışa aktarma (Export) imkanı.",
+        "Care.com Caregiver: Find Jobs için eksik: Tamamen çevrimdışı (Offline) çalışma ve gizlilik."
+      ]
+    }
+  },
+  "Dementia Reminder App": {
+    "popularity": 52,
+    "difficulty": 28,
+    "monthly_searches": "5K - 20K",
+    "market_mrr_pool": "$2.6K / ay",
+    "avg_mrr": "$522 / ay",
+    "total_downloads_pool": "~8.6K / ay",
+    "top_competitor": {
+      "name": "The Memoryboard",
+      "developer": "Memoryboard",
+      "rating": "4.96⭐ (102 reviews)",
+      "price": "Free",
+      "mrr": "$37 / ay",
+      "downloads": "~349 / ay",
+      "days_since_update": 7,
+      "model": "One-Time IAP"
+    },
+    "competitors": [
+      {
+        "rank": 1,
+        "name": "The Memoryboard",
+        "rating": "4.96⭐ (102)",
+        "mrr": "$37 / ay",
+        "downloads": "~349 / ay",
+        "updated_days_ago": 7,
+        "model": "One-Time IAP"
+      },
+      {
+        "rank": 2,
+        "name": "RemindMe! - Dementia Calendar",
+        "rating": "5.0⭐ (4)",
+        "mrr": "$1 / ay",
+        "downloads": "~10 / ay",
+        "updated_days_ago": 289,
+        "model": "One-Time IAP"
+      },
+      {
+        "rank": 3,
+        "name": "Remind Me: ToDo reminder",
+        "rating": "4.47⭐ (2,423)",
+        "mrr": "$198 / ay",
+        "downloads": "~1.5K / ay",
+        "updated_days_ago": 817,
+        "model": "One-Time IAP"
+      },
+      {
+        "rank": 4,
+        "name": "Reminder with Voice Reminders",
+        "rating": "4.65⭐ (17,426)",
+        "mrr": "$2.3K / ay",
+        "downloads": "~6.5K / ay",
+        "updated_days_ago": 12,
+        "model": "Subscription MRR"
+      },
+      {
+        "rank": 5,
+        "name": "RE.minder",
+        "rating": "4.7⭐ (775)",
+        "mrr": "$34 / ay",
+        "downloads": "~259 / ay",
+        "updated_days_ago": 779,
+        "model": "One-Time IAP"
+      }
+    ],
+    "reviews_mining": {
+      "complaints": [
+        "The Memoryboard için arayüz karmaşıklığı ve abonelik fiyatlandırması şikayetleri"
+      ],
+      "feature_requests": [
+        "The Memoryboard için eksik: Kilit ekranı ve interaktif iOS Widget desteği.",
+        "The Memoryboard için eksik: Verileri CSV/PDF veya dışa aktarma (Export) imkanı.",
+        "The Memoryboard için eksik: Tamamen çevrimdışı (Offline) çalışma ve gizlilik."
+      ]
+    }
+  },
+  "Remote Caregiver Pill Reminder": {
+    "popularity": 50,
+    "difficulty": 17,
+    "monthly_searches": "5K - 20K",
+    "market_mrr_pool": "$7.6K / ay",
+    "avg_mrr": "$1.5K / ay",
+    "total_downloads_pool": "~58.0K / ay",
+    "top_competitor": {
+      "name": "Medisafe Medication Management",
+      "developer": "MediSafe Inc.",
+      "rating": "4.71⭐ (101,082 reviews)",
+      "price": "Free",
+      "mrr": "$6.1K / ay",
+      "downloads": "~47.3K / ay",
+      "days_since_update": 58,
+      "model": "One-Time IAP"
+    },
+    "competitors": [
+      {
+        "rank": 1,
+        "name": "Medisafe Medication Management",
+        "rating": "4.71⭐ (101,082)",
+        "mrr": "$6.1K / ay",
+        "downloads": "~47.3K / ay",
+        "updated_days_ago": 58,
+        "model": "One-Time IAP"
+      },
+      {
+        "rank": 2,
+        "name": "Pillio Pill Reminder & Tracker",
+        "rating": "4.47⭐ (74)",
+        "mrr": "$131 / ay",
+        "downloads": "~362 / ay",
+        "updated_days_ago": 9,
+        "model": "Subscription MRR"
+      },
+      {
+        "rank": 3,
+        "name": "Max - Pill reminder",
+        "rating": "4.77⭐ (9,593)",
+        "mrr": "$1.1K / ay",
+        "downloads": "~8.7K / ay",
+        "updated_days_ago": 37,
+        "model": "One-Time IAP"
+      },
+      {
+        "rank": 4,
+        "name": "Dosecast: My Pill Reminder App",
+        "rating": "4.1⭐ (272)",
+        "mrr": "$33 / ay",
+        "downloads": "~92 / ay",
+        "updated_days_ago": 1243,
+        "model": "Subscription MRR"
+      },
+      {
+        "rank": 5,
+        "name": "Pill Reminder - A Meds Tracker",
+        "rating": "4.29⭐ (2,420)",
+        "mrr": "$167 / ay",
+        "downloads": "~1.6K / ay",
+        "updated_days_ago": 2967,
+        "model": "One-Time IAP"
+      }
+    ],
+    "reviews_mining": {
+      "complaints": [
+        "Kullanıcı Deneyimi: \"I literally have to take medicine every two hours, so getting an alert instead of having to watch the clock is such a ga\"",
+        "Kullanıcı Deneyimi: \"It’s one of the simplest apps on my phone, but one that has had the greatest impact on my life\"",
+        "Kullanıcı Deneyimi: \"I have had a number of medical issues beginning in the middle of COVID lockdown\"",
+        "Kullanıcı Deneyimi: \"My life has changed drastically and I have had to adjust my life to accommodate my new needs\"",
+        "Kullanıcı Deneyimi: \"When I began I had no guidance in choosing a medication reminder application\""
+      ],
+      "feature_requests": [
+        "Talep Edilen: \"My life has changed drastically and I have had to adjust my life to accommodate my new needs\"",
+        "Geliştirme Önerisi: \"Recently I found I have been having an issue with tracking a medication so I sent a request for help message\"",
+        "Talep Edilen: \"If it wasn’t for this app I don’t know if I would have found this interaction on my own but my doctors and pharmacist mo\""
+      ]
+    }
+  },
+  "Elderly Reminder Large Text": {
+    "popularity": 76,
+    "difficulty": 26,
+    "monthly_searches": "75K - 250K",
+    "market_mrr_pool": "$1.2K / ay",
+    "avg_mrr": "$245 / ay",
+    "total_downloads_pool": "~6.6K / ay",
+    "top_competitor": {
+      "name": "Remind Me: ToDo reminder",
+      "developer": "Yuma Ikeda",
+      "rating": "4.47⭐ (2,423 reviews)",
+      "price": "Free",
+      "mrr": "$218 / ay",
+      "downloads": "~1.7K / ay",
+      "days_since_update": 817,
+      "model": "One-Time IAP"
+    },
+    "competitors": [
+      {
+        "rank": 1,
+        "name": "Remind Me: ToDo reminder",
+        "rating": "4.47⭐ (2,423)",
+        "mrr": "$218 / ay",
+        "downloads": "~1.7K / ay",
+        "updated_days_ago": 817,
+        "model": "One-Time IAP"
+      },
+      {
+        "rank": 2,
+        "name": "Make It Big",
+        "rating": "4.77⭐ (6,237)",
+        "mrr": "$220 / ay",
+        "downloads": "~2.6K / ay",
+        "updated_days_ago": 1434,
+        "model": "One-Time IAP"
+      },
+      {
+        "rank": 3,
+        "name": "RE.minder",
+        "rating": "4.7⭐ (775)",
+        "mrr": "$37 / ay",
+        "downloads": "~289 / ay",
+        "updated_days_ago": 779,
+        "model": "One-Time IAP"
+      },
+      {
+        "rank": 4,
+        "name": "Text Me That",
+        "rating": "4.74⭐ (1,480)",
+        "mrr": "$343 / ay",
+        "downloads": "~951 / ay",
+        "updated_days_ago": 36,
+        "model": "Subscription MRR"
+      },
+      {
+        "rank": 5,
+        "name": "To Do Reminder with Alarm",
+        "rating": "4.59⭐ (2,697)",
+        "mrr": "$404 / ay",
+        "downloads": "~1.1K / ay",
+        "updated_days_ago": 2365,
+        "model": "Subscription MRR"
+      }
+    ],
+    "reviews_mining": {
+      "complaints": [
+        "Remind Me: ToDo reminder için arayüz karmaşıklığı ve abonelik fiyatlandırması şikayetleri"
+      ],
+      "feature_requests": [
+        "Remind Me: ToDo reminder için eksik: Kilit ekranı ve interaktif iOS Widget desteği.",
+        "Remind Me: ToDo reminder için eksik: Verileri CSV/PDF veya dışa aktarma (Export) imkanı.",
+        "Remind Me: ToDo reminder için eksik: Tamamen çevrimdışı (Offline) çalışma ve gizlilik."
+      ]
+    }
+  }
+}

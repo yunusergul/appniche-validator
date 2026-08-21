@@ -1,0 +1,924 @@
+{
+  "1. Airport Pulse Alerts": [
+    {
+      "term": "Airport Delays",
+      "popularity": 60,
+      "difficulty": 45,
+      "intent": "Navigational",
+      "monthly_volume_est": "20K - 75K",
+      "top_3_apps": [
+        {
+          "rank": 1,
+          "name": "MyTSA",
+          "rating": "4.64⭐ (31,686 reviews)",
+          "price": "Free",
+          "updated_days_ago": 2
+        },
+        {
+          "rank": 2,
+          "name": "Flighty – Live Flight Tracker",
+          "rating": "4.85⭐ (147,472 reviews)",
+          "price": "Free",
+          "updated_days_ago": 36
+        },
+        {
+          "rank": 3,
+          "name": "Flight Board",
+          "rating": "4.68⭐ (30,600 reviews)",
+          "price": "Free",
+          "updated_days_ago": 51
+        }
+      ]
+    },
+    {
+      "term": "FAA Ground Stop",
+      "popularity": 48,
+      "difficulty": 26,
+      "intent": "Commercial",
+      "monthly_volume_est": "5K - 20K",
+      "top_3_apps": [
+        {
+          "rank": 1,
+          "name": "FlowDelay",
+          "rating": "0.0⭐ (0 reviews)",
+          "price": "Free",
+          "updated_days_ago": 64
+        },
+        {
+          "rank": 2,
+          "name": "FAA Library: Pilot Manuals",
+          "rating": "3.19⭐ (294 reviews)",
+          "price": "Free",
+          "updated_days_ago": 114
+        },
+        {
+          "rank": 3,
+          "name": "King Ground School Companion",
+          "rating": "4.88⭐ (10,401 reviews)",
+          "price": "Free",
+          "updated_days_ago": 303
+        }
+      ]
+    },
+    {
+      "term": "Airport Status FAA",
+      "popularity": 75,
+      "difficulty": 41,
+      "intent": "Navigational",
+      "monthly_volume_est": "75K - 250K",
+      "top_3_apps": [
+        {
+          "rank": 1,
+          "name": "FlightStats",
+          "rating": "4.83⭐ (79,004 reviews)",
+          "price": "Free",
+          "updated_days_ago": 659
+        },
+        {
+          "rank": 2,
+          "name": "Airport Delay Status",
+          "rating": "4.0⭐ (4 reviews)",
+          "price": "Free",
+          "updated_days_ago": 3264
+        }
+      ]
+    },
+    {
+      "term": "Flight Delay Alerts",
+      "popularity": 61,
+      "difficulty": 33,
+      "intent": "Navigational",
+      "monthly_volume_est": "20K - 75K",
+      "top_3_apps": [
+        {
+          "rank": 1,
+          "name": "Flighty – Live Flight Tracker",
+          "rating": "4.85⭐ (147,472 reviews)",
+          "price": "Free",
+          "updated_days_ago": 36
+        },
+        {
+          "rank": 2,
+          "name": "Flight Tracker +",
+          "rating": "4.73⭐ (289,742 reviews)",
+          "price": "Free",
+          "updated_days_ago": 16
+        },
+        {
+          "rank": 3,
+          "name": "Flightview - Flight Tracker",
+          "rating": "3.66⭐ (6,344 reviews)",
+          "price": "Free",
+          "updated_days_ago": 210
+        }
+      ]
+    },
+    {
+      "term": "Pilot Airport Weather",
+      "popularity": 78,
+      "difficulty": 42,
+      "intent": "Navigational",
+      "monthly_volume_est": "75K - 250K",
+      "top_3_apps": [
+        {
+          "rank": 1,
+          "name": "Aviation Weather – METAR TAF",
+          "rating": "4.5⭐ (1,895 reviews)",
+          "price": "Free",
+          "updated_days_ago": 105
+        },
+        {
+          "rank": 2,
+          "name": "ForeFlight Mobile EFB",
+          "rating": "4.41⭐ (3,232 reviews)",
+          "price": "Free",
+          "updated_days_ago": 9
+        },
+        {
+          "rank": 3,
+          "name": "StationWeather - METAR and TAF",
+          "rating": "4.7⭐ (1,308 reviews)",
+          "price": "Free",
+          "updated_days_ago": 6
+        }
+      ]
+    },
+    {
+      "term": "Aviation Weather Delays",
+      "popularity": 63,
+      "difficulty": 34,
+      "intent": "Navigational",
+      "monthly_volume_est": "20K - 75K",
+      "top_3_apps": [
+        {
+          "rank": 1,
+          "name": "MyRadar Weather Radar Pro",
+          "rating": "4.84⭐ (42,849 reviews)",
+          "price": "$5.99",
+          "updated_days_ago": 9
+        },
+        {
+          "rank": 2,
+          "name": "ForeFlight Mobile EFB",
+          "rating": "4.41⭐ (3,232 reviews)",
+          "price": "Free",
+          "updated_days_ago": 9
+        },
+        {
+          "rank": 3,
+          "name": "Weather Scope: NOAA Radar Live",
+          "rating": "4.7⭐ (2,399 reviews)",
+          "price": "Free",
+          "updated_days_ago": 8
+        }
+      ]
+    },
+    {
+      "term": "Air Traffic Control Delays",
+      "popularity": 57,
+      "difficulty": 19,
+      "intent": "Navigational",
+      "monthly_volume_est": "20K - 75K",
+      "top_3_apps": [
+        {
+          "rank": 1,
+          "name": "LiveATC Air Radio",
+          "rating": "3.6⭐ (638 reviews)",
+          "price": "$4.99",
+          "updated_days_ago": 206
+        },
+        {
+          "rank": 2,
+          "name": "Tower Control Manager",
+          "rating": "4.52⭐ (7,015 reviews)",
+          "price": "Free",
+          "updated_days_ago": 112
+        },
+        {
+          "rank": 3,
+          "name": "ATC - Live Air Traffic Radio",
+          "rating": "4.68⭐ (3,233 reviews)",
+          "price": "Free",
+          "updated_days_ago": 13
+        }
+      ]
+    },
+    {
+      "term": "Ground Stop Notification App",
+      "popularity": 79,
+      "difficulty": 27,
+      "intent": "Commercial",
+      "monthly_volume_est": "75K - 250K",
+      "top_3_apps": [
+        {
+          "rank": 1,
+          "name": "Smart911",
+          "rating": "4.75⭐ (6,455 reviews)",
+          "price": "Free",
+          "updated_days_ago": 51
+        },
+        {
+          "rank": 2,
+          "name": "OnStar Guardian: Safety App",
+          "rating": "4.77⭐ (22,500 reviews)",
+          "price": "Free",
+          "updated_days_ago": 72
+        },
+        {
+          "rank": 3,
+          "name": "ActiveAlert",
+          "rating": "4.09⭐ (732 reviews)",
+          "price": "Free",
+          "updated_days_ago": 2
+        }
+      ]
+    },
+    {
+      "term": "Airport Ops Delay Tracker",
+      "popularity": 66,
+      "difficulty": 23,
+      "intent": "Transactional",
+      "monthly_volume_est": "20K - 75K",
+      "top_3_apps": [
+        {
+          "rank": 1,
+          "name": "Flighty – Live Flight Tracker",
+          "rating": "4.85⭐ (147,472 reviews)",
+          "price": "Free",
+          "updated_days_ago": 36
+        },
+        {
+          "rank": 2,
+          "name": "Flightview - Flight Tracker",
+          "rating": "3.66⭐ (6,344 reviews)",
+          "price": "Free",
+          "updated_days_ago": 210
+        },
+        {
+          "rank": 3,
+          "name": "Flight Tracker +",
+          "rating": "4.73⭐ (289,742 reviews)",
+          "price": "Free",
+          "updated_days_ago": 16
+        }
+      ]
+    },
+    {
+      "term": "Pilot Flight Crew Delays",
+      "popularity": 71,
+      "difficulty": 24,
+      "intent": "Navigational",
+      "monthly_volume_est": "75K - 250K",
+      "top_3_apps": [
+        {
+          "rank": 1,
+          "name": "LogTen Pilot Logbook",
+          "rating": "4.66⭐ (10,025 reviews)",
+          "price": "Free",
+          "updated_days_ago": 2
+        },
+        {
+          "rank": 2,
+          "name": "Flightview - Flight Tracker",
+          "rating": "3.66⭐ (6,344 reviews)",
+          "price": "Free",
+          "updated_days_ago": 210
+        },
+        {
+          "rank": 3,
+          "name": "APDL - Airline Pilot Logbook",
+          "rating": "4.4⭐ (981 reviews)",
+          "price": "Free",
+          "updated_days_ago": 100
+        }
+      ]
+    }
+  ],
+  "2. Shhh Offline": [
+    {
+      "term": "Baby Cry Detector",
+      "popularity": 63,
+      "difficulty": 34,
+      "intent": "Navigational",
+      "monthly_volume_est": "20K - 75K",
+      "top_3_apps": [
+        {
+          "rank": 1,
+          "name": "Baby Cry Translator & Detector",
+          "rating": "4.14⭐ (7 reviews)",
+          "price": "Free",
+          "updated_days_ago": 152
+        },
+        {
+          "rank": 2,
+          "name": "ChatterBaby",
+          "rating": "3.94⭐ (1,378 reviews)",
+          "price": "Free",
+          "updated_days_ago": 55
+        },
+        {
+          "rank": 3,
+          "name": "Nanit",
+          "rating": "4.67⭐ (36,745 reviews)",
+          "price": "Free",
+          "updated_days_ago": 7
+        }
+      ]
+    },
+    {
+      "term": "Baby Sound Monitor",
+      "popularity": 56,
+      "difficulty": 30,
+      "intent": "Navigational",
+      "monthly_volume_est": "20K - 75K",
+      "top_3_apps": [
+        {
+          "rank": 1,
+          "name": "Cloud Baby Monitor",
+          "rating": "4.78⭐ (17,968 reviews)",
+          "price": "$6.99",
+          "updated_days_ago": 34
+        },
+        {
+          "rank": 2,
+          "name": "Nanit",
+          "rating": "4.67⭐ (36,745 reviews)",
+          "price": "Free",
+          "updated_days_ago": 7
+        },
+        {
+          "rank": 3,
+          "name": "Lollipop - Smart baby monitor",
+          "rating": "4.21⭐ (3,347 reviews)",
+          "price": "Free",
+          "updated_days_ago": 52
+        }
+      ]
+    },
+    {
+      "term": "Baby Shusher",
+      "popularity": 52,
+      "difficulty": 30,
+      "intent": "Navigational",
+      "monthly_volume_est": "20K - 75K",
+      "top_3_apps": [
+        {
+          "rank": 1,
+          "name": "BabyShusher",
+          "rating": "2.0⭐ (1 reviews)",
+          "price": "Free",
+          "updated_days_ago": 995
+        },
+        {
+          "rank": 2,
+          "name": "Baby Shusher Sleep Miracle App",
+          "rating": "3.45⭐ (391 reviews)",
+          "price": "$1.99",
+          "updated_days_ago": 778
+        },
+        {
+          "rank": 3,
+          "name": "Sound Sleeper Baby White Noise",
+          "rating": "4.83⭐ (2,217 reviews)",
+          "price": "Free",
+          "updated_days_ago": 77
+        }
+      ]
+    },
+    {
+      "term": "Baby Sleep Monitor",
+      "popularity": 64,
+      "difficulty": 35,
+      "intent": "Navigational",
+      "monthly_volume_est": "20K - 75K",
+      "top_3_apps": [
+        {
+          "rank": 1,
+          "name": "Luna - Baby Monitor",
+          "rating": "4.22⭐ (2,917 reviews)",
+          "price": "Free",
+          "updated_days_ago": 43
+        },
+        {
+          "rank": 2,
+          "name": "Annie Baby Monitor: Nanny Cam",
+          "rating": "4.43⭐ (2,494 reviews)",
+          "price": "Free",
+          "updated_days_ago": 29
+        },
+        {
+          "rank": 3,
+          "name": "Smart Sleep Coach by Pampers™",
+          "rating": "4.72⭐ (5,953 reviews)",
+          "price": "Free",
+          "updated_days_ago": 35
+        }
+      ]
+    },
+    {
+      "term": "Sound Machine for Baby",
+      "popularity": 69,
+      "difficulty": 24,
+      "intent": "Navigational",
+      "monthly_volume_est": "20K - 75K",
+      "top_3_apps": [
+        {
+          "rank": 1,
+          "name": "White Noise Deep Sleep Sounds",
+          "rating": "4.8⭐ (206,874 reviews)",
+          "price": "Free",
+          "updated_days_ago": 21
+        },
+        {
+          "rank": 2,
+          "name": "White Noise Sleep Sounds- Guva",
+          "rating": "4.8⭐ (13,565 reviews)",
+          "price": "Free",
+          "updated_days_ago": 162
+        },
+        {
+          "rank": 3,
+          "name": "Sound Sleeper Baby White Noise",
+          "rating": "4.83⭐ (2,217 reviews)",
+          "price": "Free",
+          "updated_days_ago": 77
+        }
+      ]
+    },
+    {
+      "term": "White Noise Offline",
+      "popularity": 50,
+      "difficulty": 27,
+      "intent": "Navigational",
+      "monthly_volume_est": "5K - 20K",
+      "top_3_apps": [
+        {
+          "rank": 1,
+          "name": "White Noise Lite",
+          "rating": "4.82⭐ (273,929 reviews)",
+          "price": "Free",
+          "updated_days_ago": 1
+        },
+        {
+          "rank": 2,
+          "name": "Bedtime Fan: White Noise Baby",
+          "rating": "4.77⭐ (200,441 reviews)",
+          "price": "Free",
+          "updated_days_ago": 19
+        },
+        {
+          "rank": 3,
+          "name": "White Noise Deep Sleep Sounds",
+          "rating": "4.8⭐ (206,874 reviews)",
+          "price": "Free",
+          "updated_days_ago": 21
+        }
+      ]
+    },
+    {
+      "term": "Baby Monitor Two Phones",
+      "popularity": 48,
+      "difficulty": 16,
+      "intent": "Navigational",
+      "monthly_volume_est": "5K - 20K",
+      "top_3_apps": [
+        {
+          "rank": 1,
+          "name": "Cloud Baby Monitor",
+          "rating": "4.78⭐ (17,968 reviews)",
+          "price": "$6.99",
+          "updated_days_ago": 34
+        },
+        {
+          "rank": 2,
+          "name": "Baby Monitor 3G",
+          "rating": "4.71⭐ (2,164 reviews)",
+          "price": "$7.99",
+          "updated_days_ago": 64
+        }
+      ]
+    },
+    {
+      "term": "Private Baby Monitor No Cloud",
+      "popularity": 45,
+      "difficulty": 15,
+      "intent": "Navigational",
+      "monthly_volume_est": "5K - 20K",
+      "top_3_apps": [
+        {
+          "rank": 1,
+          "name": "Baby Monitor 3G",
+          "rating": "4.71⭐ (2,164 reviews)",
+          "price": "$7.99",
+          "updated_days_ago": 64
+        },
+        {
+          "rank": 2,
+          "name": "Cloud Baby Monitor",
+          "rating": "4.78⭐ (17,968 reviews)",
+          "price": "$6.99",
+          "updated_days_ago": 34
+        },
+        {
+          "rank": 3,
+          "name": "Nanit",
+          "rating": "4.67⭐ (36,745 reviews)",
+          "price": "Free",
+          "updated_days_ago": 7
+        }
+      ]
+    },
+    {
+      "term": "Offline Baby Shusher & Cry Alert",
+      "popularity": 72,
+      "difficulty": 25,
+      "intent": "Navigational",
+      "monthly_volume_est": "75K - 250K",
+      "top_3_apps": [
+        {
+          "rank": 1,
+          "name": "Huckleberry: Baby Tracker",
+          "rating": "4.92⭐ (71,662 reviews)",
+          "price": "Free",
+          "updated_days_ago": 8
+        },
+        {
+          "rank": 2,
+          "name": "Relax-Age Magic & Meditation",
+          "rating": "4.49⭐ (18,841 reviews)",
+          "price": "Free",
+          "updated_days_ago": 433
+        },
+        {
+          "rank": 3,
+          "name": "Baby Shusher Sleep Miracle App",
+          "rating": "3.45⭐ (391 reviews)",
+          "price": "$1.99",
+          "updated_days_ago": 778
+        }
+      ]
+    },
+    {
+      "term": "Local Baby Sound Machine iOS",
+      "popularity": 66,
+      "difficulty": 23,
+      "intent": "Navigational",
+      "monthly_volume_est": "20K - 75K",
+      "top_3_apps": [
+        {
+          "rank": 1,
+          "name": "White Noise Baby",
+          "rating": "4.78⭐ (1,737 reviews)",
+          "price": "$0.99",
+          "updated_days_ago": 104
+        },
+        {
+          "rank": 2,
+          "name": "Nanit Sound and Light",
+          "rating": "4.16⭐ (880 reviews)",
+          "price": "Free",
+          "updated_days_ago": 15
+        },
+        {
+          "rank": 3,
+          "name": "White Noise HQ: sound machine",
+          "rating": "4.76⭐ (11,880 reviews)",
+          "price": "Free",
+          "updated_days_ago": 42
+        }
+      ]
+    }
+  ],
+  "3. ShiftLoop Family": [
+    {
+      "term": "Shift Work Calendar",
+      "popularity": 60,
+      "difficulty": 33,
+      "intent": "Navigational",
+      "monthly_volume_est": "20K - 75K",
+      "top_3_apps": [
+        {
+          "rank": 1,
+          "name": "Shift Work Calendar Planner",
+          "rating": "4.73⭐ (9,542 reviews)",
+          "price": "Free",
+          "updated_days_ago": 24
+        },
+        {
+          "rank": 2,
+          "name": "Shift Work Calendar",
+          "rating": "4.52⭐ (52 reviews)",
+          "price": "Free",
+          "updated_days_ago": 70
+        },
+        {
+          "rank": 3,
+          "name": "Shift Day Work Calendar: Spoke",
+          "rating": "4.71⭐ (14,343 reviews)",
+          "price": "Free",
+          "updated_days_ago": 20
+        }
+      ]
+    },
+    {
+      "term": "Rotating Shift Schedule",
+      "popularity": 58,
+      "difficulty": 31,
+      "intent": "Navigational",
+      "monthly_volume_est": "20K - 75K",
+      "top_3_apps": [
+        {
+          "rank": 1,
+          "name": "Shift Work Calendar Planner",
+          "rating": "4.73⭐ (9,542 reviews)",
+          "price": "Free",
+          "updated_days_ago": 24
+        },
+        {
+          "rank": 2,
+          "name": "CopApp Shift Calendar Schedule",
+          "rating": "4.88⭐ (2,868 reviews)",
+          "price": "Free",
+          "updated_days_ago": 1995
+        },
+        {
+          "rank": 3,
+          "name": "Shyft - Shift Swap, Schedule",
+          "rating": "4.77⭐ (30,772 reviews)",
+          "price": "Free",
+          "updated_days_ago": 331
+        }
+      ]
+    },
+    {
+      "term": "Oilfield Calendar",
+      "popularity": 62,
+      "difficulty": 46,
+      "intent": "Navigational",
+      "monthly_volume_est": "20K - 75K",
+      "top_3_apps": [
+        {
+          "rank": 1,
+          "name": "Oilfield Calendar",
+          "rating": "4.62⭐ (1,248 reviews)",
+          "price": "$1.99",
+          "updated_days_ago": 2457
+        },
+        {
+          "rank": 2,
+          "name": "Oilfield Calendar for Hitch",
+          "rating": "2.36⭐ (39 reviews)",
+          "price": "Free",
+          "updated_days_ago": 180
+        },
+        {
+          "rank": 3,
+          "name": "Derrick: Oilfield Rotation",
+          "rating": "4.89⭐ (9 reviews)",
+          "price": "Free",
+          "updated_days_ago": 21
+        }
+      ]
+    },
+    {
+      "term": "Work Schedule Planner",
+      "popularity": 79,
+      "difficulty": 43,
+      "intent": "Navigational",
+      "monthly_volume_est": "75K - 250K",
+      "top_3_apps": [
+        {
+          "rank": 1,
+          "name": "Calendars: Schedule Planner",
+          "rating": "4.72⭐ (121,049 reviews)",
+          "price": "Free",
+          "updated_days_ago": 15
+        },
+        {
+          "rank": 2,
+          "name": "Shift Day Work Calendar: Spoke",
+          "rating": "4.71⭐ (14,343 reviews)",
+          "price": "Free",
+          "updated_days_ago": 20
+        },
+        {
+          "rank": 3,
+          "name": "My Shift Planner - Calendar",
+          "rating": "4.82⭐ (3,423 reviews)",
+          "price": "Free",
+          "updated_days_ago": 0
+        }
+      ]
+    },
+    {
+      "term": "Nurse Shift Calendar",
+      "popularity": 67,
+      "difficulty": 36,
+      "intent": "Navigational",
+      "monthly_volume_est": "20K - 75K",
+      "top_3_apps": [
+        {
+          "rank": 1,
+          "name": "NurseGrid Nurse Shift Calendar",
+          "rating": "4.89⭐ (148,375 reviews)",
+          "price": "Free",
+          "updated_days_ago": 2
+        },
+        {
+          "rank": 2,
+          "name": "My Shift Planner - Calendar",
+          "rating": "4.82⭐ (3,423 reviews)",
+          "price": "Free",
+          "updated_days_ago": 0
+        },
+        {
+          "rank": 3,
+          "name": "Supershift - Shift Calendar",
+          "rating": "4.86⭐ (5,257 reviews)",
+          "price": "Free",
+          "updated_days_ago": 6
+        }
+      ]
+    },
+    {
+      "term": "Shift Worker Family Sync",
+      "popularity": 62,
+      "difficulty": 21,
+      "intent": "Navigational",
+      "monthly_volume_est": "20K - 75K",
+      "top_3_apps": [
+        {
+          "rank": 1,
+          "name": "Shift Planning Calendar",
+          "rating": "4.73⭐ (811 reviews)",
+          "price": "Free",
+          "updated_days_ago": 2312
+        },
+        {
+          "rank": 2,
+          "name": "Shyft - Shift Swap, Schedule",
+          "rating": "4.77⭐ (30,772 reviews)",
+          "price": "Free",
+          "updated_days_ago": 331
+        },
+        {
+          "rank": 3,
+          "name": "Shift Worker",
+          "rating": "3.7⭐ (101 reviews)",
+          "price": "$1.99",
+          "updated_days_ago": 319
+        }
+      ]
+    },
+    {
+      "term": "Swing Shift Tracker",
+      "popularity": 55,
+      "difficulty": 30,
+      "intent": "Transactional",
+      "monthly_volume_est": "20K - 75K",
+      "top_3_apps": [
+        {
+          "rank": 1,
+          "name": "Sparrow - Golf",
+          "rating": "4.55⭐ (3,553 reviews)",
+          "price": "Free",
+          "updated_days_ago": 287
+        },
+        {
+          "rank": 2,
+          "name": "Swing Profile Golf Analyzer",
+          "rating": "4.65⭐ (1,571 reviews)",
+          "price": "Free",
+          "updated_days_ago": 439
+        },
+        {
+          "rank": 3,
+          "name": "Supershift - Shift Calendar",
+          "rating": "4.86⭐ (5,257 reviews)",
+          "price": "Free",
+          "updated_days_ago": 6
+        }
+      ]
+    },
+    {
+      "term": "Oilfield Hitch Calendar Family",
+      "popularity": 54,
+      "difficulty": 18,
+      "intent": "Navigational",
+      "monthly_volume_est": "5K - 20K",
+      "top_3_apps": [
+        {
+          "rank": 1,
+          "name": "Oilfield Calendar",
+          "rating": "4.62⭐ (1,248 reviews)",
+          "price": "$1.99",
+          "updated_days_ago": 2457
+        },
+        {
+          "rank": 2,
+          "name": "Oilfield Calendar for Hitch",
+          "rating": "2.36⭐ (39 reviews)",
+          "price": "Free",
+          "updated_days_ago": 180
+        },
+        {
+          "rank": 3,
+          "name": "PocketLife Calendar",
+          "rating": "4.73⭐ (41,550 reviews)",
+          "price": "Free",
+          "updated_days_ago": 30
+        }
+      ]
+    },
+    {
+      "term": "Rotating Shift Calendar for Couples",
+      "popularity": 62,
+      "difficulty": 21,
+      "intent": "Navigational",
+      "monthly_volume_est": "20K - 75K",
+      "top_3_apps": [
+        {
+          "rank": 1,
+          "name": "Shyft - Shift Swap, Schedule",
+          "rating": "4.77⭐ (30,772 reviews)",
+          "price": "Free",
+          "updated_days_ago": 331
+        },
+        {
+          "rank": 2,
+          "name": "TimeTree: Shared Calendar",
+          "rating": "4.85⭐ (89,781 reviews)",
+          "price": "Free",
+          "updated_days_ago": 8
+        },
+        {
+          "rank": 3,
+          "name": "Shift Planning Calendar",
+          "rating": "4.73⭐ (811 reviews)",
+          "price": "Free",
+          "updated_days_ago": 2312
+        }
+      ]
+    },
+    {
+      "term": "2 2 3 Shift Schedule Planner",
+      "popularity": 82,
+      "difficulty": 28,
+      "intent": "Navigational",
+      "monthly_volume_est": "75K - 250K",
+      "top_3_apps": [
+        {
+          "rank": 1,
+          "name": "NurseGrid Nurse Shift Calendar",
+          "rating": "4.89⭐ (148,375 reviews)",
+          "price": "Free",
+          "updated_days_ago": 2
+        },
+        {
+          "rank": 2,
+          "name": "Deputy: Shift Schedule Maker",
+          "rating": "4.76⭐ (4,764 reviews)",
+          "price": "Free",
+          "updated_days_ago": 3
+        },
+        {
+          "rank": 3,
+          "name": "Supershift - Shift Calendar",
+          "rating": "4.86⭐ (5,257 reviews)",
+          "price": "Free",
+          "updated_days_ago": 6
+        }
+      ]
+    },
+    {
+      "term": "Offshore Work Calendar Sync",
+      "popularity": 66,
+      "difficulty": 23,
+      "intent": "Navigational",
+      "monthly_volume_est": "20K - 75K",
+      "top_3_apps": [
+        {
+          "rank": 1,
+          "name": "Teamup Calendar",
+          "rating": "4.81⭐ (9,337 reviews)",
+          "price": "Free",
+          "updated_days_ago": 29
+        },
+        {
+          "rank": 2,
+          "name": "PocketLife Calendar",
+          "rating": "4.73⭐ (41,550 reviews)",
+          "price": "Free",
+          "updated_days_ago": 30
+        },
+        {
+          "rank": 3,
+          "name": "Timepage: Calendar Planner",
+          "rating": "4.62⭐ (15,310 reviews)",
+          "price": "Free",
+          "updated_days_ago": 14
+        }
+      ]
+    }
+  ]
+}
